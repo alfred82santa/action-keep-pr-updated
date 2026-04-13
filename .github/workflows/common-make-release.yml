@@ -60,7 +60,7 @@ jobs:
           versionFormat: 'semver'
 
       - name: Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: 'Release ${{ steps.next-version.outputs.version }}'
           prerelease: ${{ !!steps.next-version.outputs.isPrerelease }}
